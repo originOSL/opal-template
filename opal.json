@@ -1,0 +1,8 @@
+{
+  "name": "opal-template",
+  "version": "1.0.0",
+  "description": "a template for osl based opal projects",
+  "main": "script.osl",
+  "dependencies": {},
+  "tags": []
+}
